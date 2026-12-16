@@ -1,0 +1,12 @@
+services:
+  acme-aas:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: acme-aas:1.0
+
+    ports:
+      - "8501:8501"
+
+    restart: unless-stopped
