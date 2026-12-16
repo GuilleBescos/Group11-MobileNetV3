@@ -1,10 +1,12 @@
 services:
-  acme-aas:
+  group11-mobilenetv3:
     build:
       context: .
       dockerfile: Dockerfile
 
-    image: acme-aas:1.0
+    image: group11-mobilenetv3:1.0
+
+    container_name: group11-mobilenetv3
 
     ports:
       - "8501:8501"
