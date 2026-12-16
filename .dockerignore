@@ -1,15 +1,7 @@
-.git
-.gitignore
-
+.git/
 .venv/
-venv/
-
 __pycache__/
 *.pyc
-
-.pytest_cache/
-
-.rocm-wheels/
 
 training/
 tests/
@@ -17,4 +9,4 @@ tests/
 *.csv
 *.pdf
 
-README.md
+.rocm-wheels/
