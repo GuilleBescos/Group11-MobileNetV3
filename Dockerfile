@@ -6,7 +6,7 @@ ENV PYTHONDONTWRITEBYTECODE=1
 ENV PYTHONUNBUFFERED=1
 
 RUN pip install --no-cache-dir \
-    torch==2.9.1 \
+    torch==2.9.0 \
     torchvision==0.24.0 \
     --index-url https://download.pytorch.org/whl/cpu
 
