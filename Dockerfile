@@ -12,7 +12,9 @@ RUN pip install --no-cache-dir \
 
 COPY requirements.txt .
 
-RUN pip install --no-cache-dir -r requirements.txt
+RUN grep -vE '^(torch|torchvision)==' requirements.txt \
+    > /tmp/app-requirements.txt \
+    && pip install --no-cache-dir -r /tmp/app-requirements.txt
 
 COPY app/ ./app/
 COPY models/ ./models/
