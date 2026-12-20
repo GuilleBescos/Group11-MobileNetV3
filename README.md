@@ -162,7 +162,7 @@ docker run --rm -p 8501:8501 group11-mobilenetv3:1.0
 
 **Step 6. Open the interface**
 Navigate to:
-```html
+```
 http://localhost:8501
 ```
 
