@@ -113,9 +113,9 @@ cd Group11-MobileNetV3
 Install Docker Engine or Docker Desktop using the https://docs.docker.com/engine/install/ubuntu/.
 
 **Step 2. Start Docker**
-```
+```bash
 sudo systemctl start docker
-```
+```bash
 Verify Docker is running:
 ```
 docker info
@@ -150,18 +150,7 @@ Ensure that Docker Desktop is configured to use Linux containers with the WSL 2 
 **Step 2. Start Docker Desktop**
 Open Docker Desktop and wait until the Docker Engine is running.
 
-**Step 3. Open PowerShell**
-Clone the repository:
-```
-git clone git@github.com:GuilleBescos/DL.G11.git
-```
-
-Navigate to the project:
-```
-cd DL.G11
-```
-
-**Step 4. Build the Docker image**
+**Step 3. Build the Docker image**
 ```
 docker build -t group11-mobilenetv3:1.0 .
 ```
