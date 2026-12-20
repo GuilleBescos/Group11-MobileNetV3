@@ -100,12 +100,12 @@ To run the application using Docker, the following software is required:
 
 Open a terminal and clone the repository:
 ```
-git@github.com:GuilleBescos/Group11-MobileNetV3.git
+git clone git@github.com:GuilleBescos/DL.G11.git
 ```
 
 Navigate to the project directory:
 ```
-cd Group11-MobileNetV3
+cd DL.G11
 ```
 
 ### 5.2 Linux
@@ -153,12 +153,12 @@ Open Docker Desktop and wait until the Docker Engine is running.
 **Step 3. Open PowerShell**
 Clone the repository:
 ```
-git clone git@github.com:GuilleBescos/Group11-MobileNetV3.git
+git clone git@github.com:GuilleBescos/DL.G11.git
 ```
 
 Navigate to the project:
 ```
-cd Group11-MobileNetV3
+cd DL.G11
 ```
 
 **Step 4. Build the Docker image**
@@ -193,7 +193,7 @@ The user uploads a JPEG or PNG image through the Streamlit interface.
 The application verifies that:
 + The file is a valid JPEG or PNG image.
 + The file size does not exceed 10 MB.
-+ The image resolution is at least 224 × 224 pixels.
++ The image can be processed by Pillow, regardless of its original resolution.
 
 **Step 3. Image Preprocessing**
 The image is:
@@ -284,6 +284,18 @@ py -3.12 -m venv .venv
 **Step 2. Install dependencies**
 Install the CPU versions of PyTorch and torchvision, followed by the remaining packages in requirements.txt.
 
+Linux:
+```
+python -m pip install torch==2.9.0 torchvision==0.24.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements.txt
+```
+
+Windows PowerShell:
+```
+python -m pip install torch==2.9.0 torchvision==0.24.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements.txt
+```
+
 **Step 3. Start Streamlit**
 Linux:
 ```
@@ -312,7 +324,7 @@ http://localhost:8501
 | ModuleNotFoundError: app | Verify that PYTHONPATH=/app is configured in the Dockerfile |
 | Model checkpoint not found | Verify models/best_model.pth exists |
 | Docker image build fails | Check Docker connectivity and available disk space |
-| Image rejected | Use a valid JPEG/PNG image of at least 224 × 224 pixels |
+| Image rejected | Use a valid JPEG/PNG image smaller than 10 MB |
 | Application not accessible | Verify Docker is running and port 8501 is published |
 
 To use an alternative port:
