@@ -115,26 +115,26 @@ Install Docker Engine or Docker Desktop using the https://docs.docker.com/engine
 **Step 2. Start Docker**
 ```bash
 sudo systemctl start docker
-```bash
-Verify Docker is running:
 ```
+Verify Docker is running:
+```bash
 docker info
 ```
 
 **Step 3. Build the Docker image**
 From project root:
-```
+```bash
 docker build -t group11-mobilenetv3:1.0 .
 ```
 
 **Step 4. Run the container**
-```
+```bash
 docker run --rm -p 8501:8501 group11-mobilenetv3:1.0
 ```
 
 **Step 5. Access the application**
 Open your browser and navigate to:
-```
+```bash
 http://localhost:8501
 ```
 
@@ -151,18 +151,18 @@ Ensure that Docker Desktop is configured to use Linux containers with the WSL 2 
 Open Docker Desktop and wait until the Docker Engine is running.
 
 **Step 3. Build the Docker image**
-```
+```bash
 docker build -t group11-mobilenetv3:1.0 .
 ```
 
 **Step 5. Run the application**
-```
+```bash
 docker run --rm -p 8501:8501 group11-mobilenetv3:1.0
 ```
 
 **Step 6. Open the interface**
 Navigate to:
-```
+```html
 http://localhost:8501
 ```
 
