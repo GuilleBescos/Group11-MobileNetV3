@@ -99,13 +99,13 @@ To run the application using Docker, the following software is required:
 ### 5.1 Clone the repository
 
 Open a terminal and clone the repository:
-```
-git clone git@github.com:GuilleBescos/DL.G11.git
+```bash
+git clone git@github.com:GuilleBescos/Group11-MobileNetV3.git
 ```
 
 Navigate to the project directory:
-```
-cd DL.G11
+```bash
+cd Group11-MobileNetV3
 ```
 
 ### 5.2 Linux
