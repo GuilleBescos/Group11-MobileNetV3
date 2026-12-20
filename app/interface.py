@@ -7,7 +7,7 @@ from app.inference import load_model, predict
 
 
 MAX_FILE_SIZE = 10 * 1024 * 1024
-MIN_RESOLUTION = 224
+TARGET_SIZE = (224, 224)
 CONFIDENCE_THRESHOLD = 0.70
 
 
@@ -39,14 +39,10 @@ def validate_image(uploaded_file):
             "The file is not a valid image."
         )
 
-    width, height = image.size
-
-    if width < MIN_RESOLUTION or height < MIN_RESOLUTION:
-        raise ValueError(
-            "The image must be at least 224 x 224 pixels."
-        )
-
-    return image.convert("RGB")
+    return image.convert("RGB").resize(
+        TARGET_SIZE,
+        Image.Resampling.BICUBIC,
+    )
 
 
 def render_interface():
